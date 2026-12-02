@@ -84,6 +84,7 @@ Stanford class leaderboard (Spring 2026) - 2 B200 GPUs
 
 | Name           | Training Step Time (ms) | Verification status (leave empty) |
 | :------------- | ----------------------: | --------------------------------: |
+| [yiyualt](https://github.com/yiyualt) (2× NVIDIA L20X) | 7766.091 ms | |
 | naive baseline |                10000 ms |                          Verified |
 
 </details>
