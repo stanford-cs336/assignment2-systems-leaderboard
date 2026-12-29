@@ -84,6 +84,7 @@ Stanford class leaderboard (Spring 2026) - 2 B200 GPUs
 
 | Name           | Training Step Time (ms) | Verification status (leave empty) |
 | :------------- | ----------------------: | --------------------------------: |
+| Eason Wheng    |             4483.204 ms |                                   |
 | naive baseline |                10000 ms |                          Verified |
 
 </details>
